@@ -111,28 +111,28 @@
       <img src="https://source.unsplash.com/300x200/?sweets">
       <h3>Sweets</h3>
       <p class="price">₹300 / kg</p>
-      <a class="btn" href="https://wa.me/919876543210?text=I want Sweets">Order</a>
+      <a class="btn" href="https://wa.me/8830083177?text=I want Sweets">Order</a>
     </div>
 
     <div class="card">
       <img src="https://source.unsplash.com/300x200/?papad">
       <h3>Papad</h3>
       <p class="price">₹200 / kg</p>
-      <a class="btn" href="https://wa.me/919876543210?text=I want Papad">Order</a>
+      <a class="btn" href="https://wa.me/8830083177?text=I want Papad">Order</a>
     </div>
 
     <div class="card">
       <img src="https://source.unsplash.com/300x200/?poha">
       <h3>Chuda</h3>
       <p class="price">₹80 / kg</p>
-      <a class="btn" href="https://wa.me/919876543210?text=I want Chuda">Order</a>
+      <a class="btn" href="https://wa.me/8830083177?text=I want Chuda">Order</a>
     </div>
 
     <div class="card">
       <img src="https://source.unsplash.com/300x200/?soft-drink">
       <h3>Coldrink</h3>
       <p class="price">₹40 / bottle</p>
-      <a class="btn" href="https://wa.me/919876543210?text=I want Coldrink">Order</a>
+      <a class="btn" href="https://wa.me/8830083177?text=I want Coldrink">Order</a>
     </div>
 
   </div>
@@ -159,7 +159,8 @@
 
   <p><b>UPI ID: 8830083177@upi</b></p>
 
-  <a class="btn" href="upi://pay?pa=yourupiid@upi&pn=DairyShop&cu=INR">
+  <a class="btn" href="upi://pay?pa=8830083177
+@upi&pn=DairyShop&cu=INR">
     💳 Pay Now
   </a>
 </div>
